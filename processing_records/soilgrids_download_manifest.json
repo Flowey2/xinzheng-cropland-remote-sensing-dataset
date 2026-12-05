@@ -1,0 +1,372 @@
+[
+  {
+    "property": "soc",
+    "depth": "0-5cm",
+    "coverage": "soc_0-5cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_soc_0-5cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 339.0,
+    "mean": 101.54971537001897,
+    "content_type": "image/tiff",
+    "download_bytes": 37223,
+    "sha256": "cbb1fc06e4e982b721153eac5eb646f97b342b869759d1b011f948e1075395a1",
+    "size_bytes": 37223
+  },
+  {
+    "property": "soc",
+    "depth": "5-15cm",
+    "coverage": "soc_5-15cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_soc_5-15cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 182.0,
+    "mean": 63.18416915153158,
+    "content_type": "image/tiff",
+    "download_bytes": 27072,
+    "sha256": "6d8d85fcf0c5c00dc6c41f9e43ee2d600174c33ebb139905887fb7b1b845f030",
+    "size_bytes": 27072
+  },
+  {
+    "property": "phh2o",
+    "depth": "0-5cm",
+    "coverage": "phh2o_0-5cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_phh2o_0-5cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 84.0,
+    "mean": 72.99053944158308,
+    "content_type": "image/tiff",
+    "download_bytes": 16961,
+    "sha256": "8f71cc7e80e0f13f25229c7f2e520a096515c80927b29c9deff683cd7bb04867",
+    "size_bytes": 16961
+  },
+  {
+    "property": "phh2o",
+    "depth": "5-15cm",
+    "coverage": "phh2o_5-15cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_phh2o_5-15cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 85.0,
+    "mean": 73.46356736242885,
+    "content_type": "image/tiff",
+    "download_bytes": 16819,
+    "sha256": "181c2f3222ac326a9b1290e863d3109678c429086f1e469fe635aca1dedae033",
+    "size_bytes": 16819
+  },
+  {
+    "property": "nitrogen",
+    "depth": "0-5cm",
+    "coverage": "nitrogen_0-5cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_nitrogen_0-5cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 212.0,
+    "mean": 84.09742477636216,
+    "content_type": "image/tiff",
+    "download_bytes": 24885,
+    "sha256": "4a536eddd1fe6e3e5d9243d3f5e2b5b03aafc7d60a8353672f2124e3794acfff",
+    "size_bytes": 24885
+  },
+  {
+    "property": "nitrogen",
+    "depth": "5-15cm",
+    "coverage": "nitrogen_5-15cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_nitrogen_5-15cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 143.0,
+    "mean": 68.93041474654378,
+    "content_type": "image/tiff",
+    "download_bytes": 12550,
+    "sha256": "889f7d4d880c79de69d725ee00561778d6fab1a42a0ee643cdcf9fa40740acba",
+    "size_bytes": 12550
+  },
+  {
+    "property": "clay",
+    "depth": "0-5cm",
+    "coverage": "clay_0-5cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_clay_0-5cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 234.0,
+    "mean": 155.7725941989699,
+    "content_type": "image/tiff",
+    "download_bytes": 37351,
+    "sha256": "746fa972e05f79855bad49105fac5355375ea87d686ef37ab0a5d858d6285c2f",
+    "size_bytes": 37351
+  },
+  {
+    "property": "clay",
+    "depth": "5-15cm",
+    "coverage": "clay_5-15cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_clay_5-15cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 248.0,
+    "mean": 163.12759555435076,
+    "content_type": "image/tiff",
+    "download_bytes": 37375,
+    "sha256": "a9be517ee29c976e087adf8cbd8ed5d4cb590a99418647344e1a5baa78361f6a",
+    "size_bytes": 37375
+  },
+  {
+    "property": "cec",
+    "depth": "0-5cm",
+    "coverage": "cec_0-5cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_cec_0-5cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 236.0,
+    "mean": 164.34372458660883,
+    "content_type": "image/tiff",
+    "download_bytes": 34600,
+    "sha256": "df9e73b26e2fd80cca2bd9286863c6bc1b5d57875248e815d96f35506354cc5b",
+    "size_bytes": 34600
+  },
+  {
+    "property": "cec",
+    "depth": "5-15cm",
+    "coverage": "cec_5-15cm_Q0.5",
+    "output": "data/processed/soilgrids/xinzheng/soilgrids_cec_5-15cm_Q0.5.tif",
+    "status": "success",
+    "width": 217,
+    "height": 170,
+    "crs": "PROJCS[\"unknown\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Interrupted_Goode_Homolosine\"],PARAMETER[\"central_meridian\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "transform": [
+      250.5135611197394,
+      0.0,
+      10996506.67606028,
+      0.0,
+      -250.2452831142527,
+      3857866.653374153
+    ],
+    "bounds": [
+      10996506.67606028,
+      3815324.95524473,
+      11050868.118823264,
+      3857866.653374153
+    ],
+    "resolution": [
+      250.5135611197394,
+      250.2452831142527
+    ],
+    "nodata": null,
+    "valid_pixels": 36890,
+    "min": 0.0,
+    "max": 242.0,
+    "mean": 164.16982922201137,
+    "content_type": "image/tiff",
+    "download_bytes": 33549,
+    "sha256": "1e7c9ce8ad677c8bd6946d870d0ee01918e60b2a775e8c36576756c5de20ca45",
+    "size_bytes": 33549
+  }
+]

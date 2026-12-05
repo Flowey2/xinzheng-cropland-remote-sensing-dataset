@@ -1,0 +1,6 @@
+{
+  "annual_netcdf_count": 10,
+  "monthly_geotiff_count": 120,
+  "monthly_valid_pixel_count_sum": 4440,
+  "errors": []
+}

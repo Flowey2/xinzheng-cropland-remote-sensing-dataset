@@ -1,0 +1,102 @@
+[
+  {
+    "year": 2016,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 3.5423343181610107,
+    "max_precip_mm": 222.2439727783203,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2016.nc"
+  },
+  {
+    "year": 2017,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 0.0,
+    "max_precip_mm": 163.44207763671875,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2017.nc"
+  },
+  {
+    "year": 2018,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 2.5919830799102783,
+    "max_precip_mm": 194.28811645507812,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2018.nc"
+  },
+  {
+    "year": 2019,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 0.14454378187656403,
+    "max_precip_mm": 199.4307861328125,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2019.nc"
+  },
+  {
+    "year": 2020,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 4.737378120422363,
+    "max_precip_mm": 220.39117431640625,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2020.nc"
+  },
+  {
+    "year": 2021,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 0.0,
+    "max_precip_mm": 629.0701904296875,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2021.nc"
+  },
+  {
+    "year": 2022,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 0.0,
+    "max_precip_mm": 223.59518432617188,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2022.nc"
+  },
+  {
+    "year": 2023,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 0.0,
+    "max_precip_mm": 232.71983337402344,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2023.nc"
+  },
+  {
+    "year": 2024,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 2.829296588897705,
+    "max_precip_mm": 402.7600402832031,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2024.nc"
+  },
+  {
+    "year": 2025,
+    "months": 12,
+    "grid_width": 10,
+    "grid_height": 9,
+    "valid_pixels_all_months": 444,
+    "min_precip_mm": 0.0,
+    "max_precip_mm": 353.09307861328125,
+    "netcdf": "data/processed/chirps_v3/xinzheng/netcdf/xinzheng_chirps_v3_2025.nc"
+  }
+]

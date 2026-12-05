@@ -1,0 +1,149 @@
+{
+  "project": "Xinzheng Sentinel-2 annual cloud-free composites",
+  "source": "data/processed/sentinel2/xinzheng",
+  "target_crs": "EPSG:4547",
+  "periods": {
+    "2024": "2024-04-01 to 2024-10-31",
+    "2025": "2025-04-01 to 2025-10-31"
+  },
+  "scene_count": 71,
+  "unique_dates": {
+    "2024": [
+      "2024-04-21",
+      "2024-04-26",
+      "2024-05-01",
+      "2024-05-16",
+      "2024-06-15",
+      "2024-06-20",
+      "2024-06-25",
+      "2024-06-30",
+      "2024-08-14",
+      "2024-08-29",
+      "2024-09-03",
+      "2024-09-23",
+      "2024-10-03",
+      "2024-10-08",
+      "2024-10-23"
+    ],
+    "2025": [
+      "2025-04-01",
+      "2025-04-06",
+      "2025-04-16",
+      "2025-04-28",
+      "2025-05-01",
+      "2025-05-11",
+      "2025-05-16",
+      "2025-05-21",
+      "2025-05-26",
+      "2025-06-05",
+      "2025-06-15",
+      "2025-06-27",
+      "2025-07-05",
+      "2025-07-25",
+      "2025-07-30",
+      "2025-09-13",
+      "2025-10-28"
+    ]
+  },
+  "cloud_mask": {
+    "scl_invalid_classes": [
+      0,
+      1,
+      3,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "cloud_buffer_classes": [
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "buffer_distance_approx_m": 40,
+    "method": "SCL classification with binary dilation"
+  },
+  "composite_method": "Same-date MGRS tiles mosaicked first; per-pixel median across valid dates",
+  "resampling": {
+    "reflectance": "bilinear",
+    "SCL": "nearest"
+  },
+  "nodata": 0,
+  "outputs": [
+    {
+      "year": "2024",
+      "band": "B02",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2024/2024_B02_10m_median.tif"
+    },
+    {
+      "year": "2024",
+      "band": "B03",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2024/2024_B03_10m_median.tif"
+    },
+    {
+      "year": "2024",
+      "band": "B04",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2024/2024_B04_10m_median.tif"
+    },
+    {
+      "year": "2024",
+      "band": "B08",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2024/2024_B08_10m_median.tif"
+    },
+    {
+      "year": "2024",
+      "band": "B11",
+      "resolution_m": 20,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2024/2024_B11_20m_median.tif"
+    },
+    {
+      "year": "2024",
+      "band": "B12",
+      "resolution_m": 20,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2024/2024_B12_20m_median.tif"
+    },
+    {
+      "year": "2025",
+      "band": "B02",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2025/2025_B02_10m_median.tif"
+    },
+    {
+      "year": "2025",
+      "band": "B03",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2025/2025_B03_10m_median.tif"
+    },
+    {
+      "year": "2025",
+      "band": "B04",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2025/2025_B04_10m_median.tif"
+    },
+    {
+      "year": "2025",
+      "band": "B08",
+      "resolution_m": 10,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2025/2025_B08_10m_median.tif"
+    },
+    {
+      "year": "2025",
+      "band": "B11",
+      "resolution_m": 20,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2025/2025_B11_20m_median.tif"
+    },
+    {
+      "year": "2025",
+      "band": "B12",
+      "resolution_m": 20,
+      "output": "data/processed/sentinel2/xinzheng/annual_composites/2025/2025_B12_20m_median.tif"
+    }
+  ]
+}

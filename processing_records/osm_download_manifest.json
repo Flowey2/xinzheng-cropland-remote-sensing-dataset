@@ -1,0 +1,36 @@
+{
+  "source": "Geofabrik Henan OpenStreetMap PBF",
+  "source_url": "https://download.geofabrik.de/asia/china/henan-latest.osm.pbf",
+  "license": "Open Database License (ODbL)",
+  "attribution": "© OpenStreetMap contributors",
+  "source_file": "data/raw/osm/henan-latest.osm.pbf",
+  "boundary": "metadata/xinzheng_boundary.geojson",
+  "output_crs": "EPSG:4326",
+  "processing": "Spatial clipping to Xinzheng administrative boundary",
+  "results": {
+    "roads": {
+      "file": "data/processed/osm/xinzheng/osm_roads.gpkg",
+      "layer": "roads",
+      "feature_count": 5022,
+      "size_bytes": 1888256,
+      "sha256": "8a7769ac071c4e7bb61090913575c942e0df278dc51d249f833188df6e777f0b",
+      "crs": "EPSG:4326"
+    },
+    "waterways": {
+      "file": "data/processed/osm/xinzheng/osm_waterways.gpkg",
+      "layer": "waterways",
+      "feature_count": 34,
+      "size_bytes": 118784,
+      "sha256": "e33e6a4ffa01dd58716c09422f8735a80fafcf70d1675074d3f83f793c4c571c",
+      "crs": "EPSG:4326"
+    },
+    "waterbodies": {
+      "file": "data/processed/osm/xinzheng/osm_waterbodies.gpkg",
+      "layer": "waterbodies",
+      "feature_count": 89,
+      "size_bytes": 335872,
+      "sha256": "b20a15fd4259af6cd663f2442ce952a3596a92e675d00afcd36ca0759f39fcb6",
+      "crs": "EPSG:4326"
+    }
+  }
+}
