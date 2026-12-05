@@ -1,0 +1,998 @@
+[
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/2024_B02_10m_median.tif",
+    "size_bytes": 12836854,
+    "sha256": "ba4189a9a97580b43eef695c75cbffda990c648b6445dd85c4e1d93c48f5de1a"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/2024_B03_10m_median.tif",
+    "size_bytes": 12986859,
+    "sha256": "5b933f813ed582b0ab23caa0e6d857ff612990e1b9f187b2c95638f18301f129"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/2024_B04_10m_median.tif",
+    "size_bytes": 13395729,
+    "sha256": "3c5d9939355fd8e60f1301ef4771f1dbbb5aa5f8503b6492b8242768ee9a5c7c"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/2024_B08_10m_median.tif",
+    "size_bytes": 13541245,
+    "sha256": "b5a81d6233543e7c3b9441e40b2bf4c28ed565ebf7cb79dcfb0b45af20d88bad"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/2024_B11_20m_median.tif",
+    "size_bytes": 3416870,
+    "sha256": "99471e1db38cefe23174bd93e4bf19c15e8c471add2320d6825f85a78839269d"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/2024_B12_20m_median.tif",
+    "size_bytes": 3467222,
+    "sha256": "86a2ae45e2fd8f89801131b8bd50665ff4dfe37014b0a309d95eebfdf778e265"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/valid_observations_10m.tif",
+    "size_bytes": 267884,
+    "sha256": "efaa76e7f13588fd5b8b601e6a2c65d8d8752b32b21bd6db7198b6bf8da99bd3"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2024/valid_observations_20m.tif",
+    "size_bytes": 119241,
+    "sha256": "df665935f21bd38c2b89d4edad18182365dbeb366e956511ca02acdd8ce92f70"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/2025_B02_10m_median.tif",
+    "size_bytes": 12868709,
+    "sha256": "1c1d3177c41ae6fa1fff8853a746be0a35545f6d884aacf67be8ced4713a4dd6"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/2025_B03_10m_median.tif",
+    "size_bytes": 13033174,
+    "sha256": "05a5a75e91d3feabf1d48330a559ffdbf1f2ab997cae3cad03af57a47add73de"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/2025_B04_10m_median.tif",
+    "size_bytes": 13463499,
+    "sha256": "30cc9b52aff08248360f593a9dcd752d7049b3a3d9ed7173eb9643cc4f770aa0"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/2025_B08_10m_median.tif",
+    "size_bytes": 13530650,
+    "sha256": "d3882f2f40a877728e5df379cc138a339f3cdc7372cf20e5b561c1b7b5921b8f"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/2025_B11_20m_median.tif",
+    "size_bytes": 3406079,
+    "sha256": "f8744010bda6d4e7566aad6196cd91fdd822e92d7ac9880737cda45393ebea1f"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/2025_B12_20m_median.tif",
+    "size_bytes": 3460915,
+    "sha256": "00f6739c5ffd5626d06405c33dd920bc28905b06c7b24df140adea9f2489c088"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/valid_observations_10m.tif",
+    "size_bytes": 513161,
+    "sha256": "631f95b4d8b64e42f4892e5a696c65c511d7e7ea12c103e7ad11b5945a182d5f"
+  },
+  {
+    "group": "sentinel2",
+    "path": "processed_data/sentinel2/2025/valid_observations_20m.tif",
+    "size_bytes": 220275,
+    "sha256": "070365f7bd1585d7369f7e633288adcc934c10367ad56f00f88e63e8fd13236f"
+  },
+  {
+    "group": "dem",
+    "path": "processed_data/dem/xinzheng_dem_30m_nodatafix.tif",
+    "size_bytes": 3838617,
+    "sha256": "1ea4c50eaab0b92ab48e9f794bbe60bfe394caa5c6b91ec287182371babc1404"
+  },
+  {
+    "group": "worldcover",
+    "path": "processed_data/worldcover/xinzheng_worldcover_2021_10m.tif",
+    "size_bytes": 1238792,
+    "sha256": "6dcd9ba5574c8f52b2897885f072fd07dd24218d8e4cddf38b6446307fcbc74b"
+  },
+  {
+    "group": "clcd",
+    "path": "processed_data/clcd/xinzheng_clcd_2020_30m.tif",
+    "size_bytes": 94140,
+    "sha256": "7720406c156578e5799590640fd86de706876793ba3f29ae970dc50b5629b0b0"
+  },
+  {
+    "group": "clcd",
+    "path": "processed_data/clcd/xinzheng_clcd_2022_30m.tif",
+    "size_bytes": 95118,
+    "sha256": "951c516fa0b2808c8c14ba988f0ce8ee3d0daa6931b22c84259eee9a0f9bd1a4"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_cec_0-5cm_cmol(c)_kg.tif",
+    "size_bytes": 33728,
+    "sha256": "cf9a74e3997bad4cfdb5498842b20999004ffae200d9538ea44b342509ded155"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_cec_5-15cm_cmol(c)_kg.tif",
+    "size_bytes": 33281,
+    "sha256": "e7cdc2732e86a321b00705d30021a4e710857cab6ea9205552862ca7e9bae627"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_clay_0-5cm_%.tif",
+    "size_bytes": 34863,
+    "sha256": "bd87841f5470fbaea61f3895906a93febf5f044146689699029adba6c744dd50"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_clay_5-15cm_%.tif",
+    "size_bytes": 34754,
+    "sha256": "f719c55adaab1f2a37dacc095e51c7fc2881155feb9395fa785035862c955b9c"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_nitrogen_0-5cm_g_kg.tif",
+    "size_bytes": 33001,
+    "sha256": "fc54063863189abc5ede63fa643b14d8ec40c6d81533f63cf8e247bc8d08188f"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_nitrogen_5-15cm_g_kg.tif",
+    "size_bytes": 20686,
+    "sha256": "76f022d6ece1547c282e72c69c9dc72bc73b1ec23b4bca7ed13ccd35f6d85654"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_phh2o_0-5cm_pH.tif",
+    "size_bytes": 22650,
+    "sha256": "4e4c81c23070fad7b3eb74fd81440905c9a889d570faeac529288b286a8d6a21"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_phh2o_5-15cm_pH.tif",
+    "size_bytes": 22125,
+    "sha256": "3fb7803989e1cbb2e293d8a5ee06d3030f34f05d436f6861ddbb9ba79e00f525"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_soc_0-5cm_g_kg.tif",
+    "size_bytes": 34000,
+    "sha256": "971ae93e9a98065a33a82eee48e86a2cea143efc00a4630105b9480a82d1ae39"
+  },
+  {
+    "group": "soilgrids",
+    "path": "processed_data/soilgrids/soilgrids_soc_5-15cm_g_kg.tif",
+    "size_bytes": 30865,
+    "sha256": "65639741c95d5a882b4f40620859dd74a3be14fd0f2285c761512df9fd79760a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-01.tif",
+    "size_bytes": 557,
+    "sha256": "8c67f47cbe7cc82aade8daf02dd009c8523665e31900570367726a87b69ce90a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-02.tif",
+    "size_bytes": 555,
+    "sha256": "e9bfed9440a88edd9bc6c2027c81a4a053c4488488b3dace11c618d227efd7c1"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-03.tif",
+    "size_bytes": 555,
+    "sha256": "b4006699c1d0252980124ffbb5d7fd83c8052cea4a78cd7d075958c60dbf0a9f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-04.tif",
+    "size_bytes": 555,
+    "sha256": "b8a8fd1cbf8fd9914deba12a8f521238943309d12c5e651e0274fad4f297d49c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-05.tif",
+    "size_bytes": 554,
+    "sha256": "3c92c19f9a22a4701eabf51ff5a300beb0ad2998831bb9bc4ce82eed37c30d1d"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-06.tif",
+    "size_bytes": 558,
+    "sha256": "fbed00f3e556c738a6f961e134099df74c25bd4d5e2dd2c294991100d90fe0ba"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-07.tif",
+    "size_bytes": 553,
+    "sha256": "897e4c21b58fcb996a5a39c67f2e2b14c75f80d2b32a068047f22951c837a5ab"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-08.tif",
+    "size_bytes": 558,
+    "sha256": "ee0433b7f022c976bb9e063f59cd11891bdb071251b877013d29a6c4c44b070b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-09.tif",
+    "size_bytes": 554,
+    "sha256": "98418273c1513bfed042a3b01f6c24bc2c121eb4298eea4932874e274aaa4695"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-10.tif",
+    "size_bytes": 554,
+    "sha256": "cb3c6f6eabcae46b88e02bc80ad7a51cb47d664e0c77651a997fc66032246d73"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-11.tif",
+    "size_bytes": 554,
+    "sha256": "40b1206771c47470e3f6f47ec3dcc2a71c4ba5769db8925348c59c14c40f7642"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2016-12.tif",
+    "size_bytes": 556,
+    "sha256": "4f27fec1a718c0310c4e485bd969ac4a3055cbf5f32e1f81f81ac7e60d230232"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-01.tif",
+    "size_bytes": 539,
+    "sha256": "ebf78d4d78709e11dbb37c1bdd8005b744a7d94f7a912dd044e8086dbfc58a55"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-02.tif",
+    "size_bytes": 555,
+    "sha256": "f1c8c258bb4c9ed922dd991f0a3ae9adc07e498aa7dc155a5dcb6f9726720c38"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-03.tif",
+    "size_bytes": 557,
+    "sha256": "ffd3dbc166fba8873dc66030ec3433e653015f66c256f67ab951becda7d99a49"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-04.tif",
+    "size_bytes": 554,
+    "sha256": "0370b12bdcdde8255fc5aef07c9d0f1b6137ddcacab65ba30b34430e74ec97f3"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-05.tif",
+    "size_bytes": 556,
+    "sha256": "e0a566737279adc10b12524fcfd0554d6c9f271c7a59655f17a9f0b309c8006c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-06.tif",
+    "size_bytes": 557,
+    "sha256": "6b0d74cbb6e0aadf147b7b512ccd0090680ba5e6fed104291bdabd26da1badf4"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-07.tif",
+    "size_bytes": 559,
+    "sha256": "7cc7bcbd96c79eedb8778b21f38beb7bf3334facbd36d8c3ed95625beeefca7b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-08.tif",
+    "size_bytes": 554,
+    "sha256": "99b5a206f536e0479590cc35b35b5f565f1076eb3fc9701141307b2808e61aa3"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-09.tif",
+    "size_bytes": 558,
+    "sha256": "f56bceb6b66daf889dfeb5070c20da0be677ffd165531b41ad3e4fa3e3ebe7be"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-10.tif",
+    "size_bytes": 557,
+    "sha256": "d36cbdf85f38e1d958dbe003882914735761e017852c76f4faa60ff0d7f1943e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-11.tif",
+    "size_bytes": 558,
+    "sha256": "0755e0d8e89a40bc3bbc34cc062ec2ab9ae75c09afa4cea2418fa5e5a95fa08f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2017-12.tif",
+    "size_bytes": 556,
+    "sha256": "6481df57cf2c71c5830ef7b07e46f87bf702842a5dc8f124ae6ab96cf2eecbbd"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-01.tif",
+    "size_bytes": 554,
+    "sha256": "6b9fbad768d6f1ae76aa1be3447e895bb0f739cdb3456fcb5a9bdbe6a38d1676"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-02.tif",
+    "size_bytes": 557,
+    "sha256": "cc67b3f8cb7695d9c575bd368fd23276c4a870702a2b4562451550e8e8c6de32"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-03.tif",
+    "size_bytes": 559,
+    "sha256": "923caa80377a5c86b3003ee4674c37fda8ab0d1b2260365f206a331be34071e5"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-04.tif",
+    "size_bytes": 557,
+    "sha256": "c047fccc7f88ae1758fe64e34f6b5b3d3ab1eda9bf2e955ac612ad56bd9f440f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-05.tif",
+    "size_bytes": 558,
+    "sha256": "3bd2ed0d7ff1d7e50ca5aeb9867cdaa7ca7c1ddc955b5a13604bd4e02f093fb7"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-06.tif",
+    "size_bytes": 557,
+    "sha256": "8739544859eeb0f126979d88e4c0884993438edc6859cf78c91f5a08b19250b2"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-07.tif",
+    "size_bytes": 555,
+    "sha256": "3c783b149e68de2351447350729bcbc2da61a79b73cbf0d2306295df42ec35e7"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-08.tif",
+    "size_bytes": 554,
+    "sha256": "7ca2d352920b2c5c342faed5f7239816f1f6d2d95ee61e128b8dc69742bc0ce4"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-09.tif",
+    "size_bytes": 555,
+    "sha256": "8d4df1f1c1d8b20cf6f802cf636853344003a6d46730f2c10b473d9a179c0c0b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-10.tif",
+    "size_bytes": 557,
+    "sha256": "c26424f55cbd00b7c2f4596dfabaabb7a97e8420511842560673f03e01507ffd"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-11.tif",
+    "size_bytes": 558,
+    "sha256": "91757dfdf6cf0749a529b1b19fe0e34bbf421f4baf2ac5a203672c624ed85e1e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2018-12.tif",
+    "size_bytes": 556,
+    "sha256": "7fdc0a257e24febd2e86abb17952b7a2557349d1986bb3c7c56a386ce6936621"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-01.tif",
+    "size_bytes": 556,
+    "sha256": "ba155ddc956c1b37e7dfa8504784562d12055f7df7299bf887098ddf991fd45f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-02.tif",
+    "size_bytes": 554,
+    "sha256": "7ff463bfe589c7d318165fe82cb4d8e6f8d889222a065bbac13c9085cb55e5b8"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-03.tif",
+    "size_bytes": 556,
+    "sha256": "e20a5133036aa0e68e7231e525b65ca3e4754c8e1cd75d49ef77a813468bf2e9"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-04.tif",
+    "size_bytes": 559,
+    "sha256": "ecaeffe81ea7e20a859ca3494502066103dfb9752455482b36aa8fa0cac656b9"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-05.tif",
+    "size_bytes": 557,
+    "sha256": "01685b06bf4ec144794e05d4d1a5a1031d7b3195fe10d3b36c446375fa21ed9c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-06.tif",
+    "size_bytes": 555,
+    "sha256": "081c39791e977248e18fea8d26e31364ef30c5c9f33e68d2499c813ee503e128"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-07.tif",
+    "size_bytes": 559,
+    "sha256": "5529790c1226827527b4ee0680254f5ebc28dceff911425750bec5deec149ab8"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-08.tif",
+    "size_bytes": 554,
+    "sha256": "73b79243015393bcc46d8d8f836f0ce83818765122c0e1f3e807ac76a1eb0121"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-09.tif",
+    "size_bytes": 555,
+    "sha256": "f0a51cb174bd1ee38fdcd75063115e3cd52c25780f7bc0454c2f1a7ad8e2683c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-10.tif",
+    "size_bytes": 556,
+    "sha256": "7b69d074b71a6002a228a299a00bdd68f41530e2e9f3ad3d1bc17c96fdf4e3d7"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-11.tif",
+    "size_bytes": 554,
+    "sha256": "e1fede03a1d4cb090df69a2035ae11410f1cf60548271bce5cfc8d68859e746f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2019-12.tif",
+    "size_bytes": 557,
+    "sha256": "14bd7fb62fc49ac0f88b2832b0effd17838abc36f9818facaefe923b2fa2b562"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-01.tif",
+    "size_bytes": 553,
+    "sha256": "234bb67fbd0caa5b98e4948dc25d14ad472d02640a84a3bebf20b2beda178f01"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-02.tif",
+    "size_bytes": 558,
+    "sha256": "1cb9c16555b7068841f8bb3b0cddcb1962c12466351aa95623290d7514e9191c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-03.tif",
+    "size_bytes": 557,
+    "sha256": "239adfb238753a09c7cb58872a3bc08c9d5624ebc04aced263128f762d8d0f81"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-04.tif",
+    "size_bytes": 559,
+    "sha256": "5a49f78ff455436d315b61e9a375edf0b6df12b933907ea0f692ce6b607f8112"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-05.tif",
+    "size_bytes": 556,
+    "sha256": "dc1ec599d0ed70c75f2e3810529af67d5f8ca06ffa89fe95b44cb8eae5000e0e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-06.tif",
+    "size_bytes": 557,
+    "sha256": "d668c7d583b7accaf9029ed80a6f83403516d2f33b60f69c1dc85f8334f48ffd"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-07.tif",
+    "size_bytes": 556,
+    "sha256": "81915570e957853142b838ed2d1e2da2c44b6933f0a642921fac1579ea2c4a83"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-08.tif",
+    "size_bytes": 553,
+    "sha256": "ddf268c497c2625aa77b2295a935969c0a0f55ca628f24c5dfec6be3c644dc5e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-09.tif",
+    "size_bytes": 554,
+    "sha256": "ffea7e9a7a07a46cb91376c0859bf4cb441c29aa0d5f2365fc9b73660161a951"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-10.tif",
+    "size_bytes": 558,
+    "sha256": "005f194fb481d00574361c50855199a665f12775fa4c577f0c5cc9339d2e088a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-11.tif",
+    "size_bytes": 556,
+    "sha256": "263b9577273a38990a1cd22f829d5a6db3100f0f05cb12577015b4958a235cf4"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2020-12.tif",
+    "size_bytes": 555,
+    "sha256": "f981ebf9bcfea92a4362bf01425a91a957509c36db41c131ae3fdddc8188a506"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-01.tif",
+    "size_bytes": 558,
+    "sha256": "343e9d340d4024d3f4733c0d136193e4e7b998e12e2ef5a10d7db920cb3639d8"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-02.tif",
+    "size_bytes": 555,
+    "sha256": "f07509a5353a2f950a098f2c0c5858ba1de0233e90e8c8a56c2eb74c131e6203"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-03.tif",
+    "size_bytes": 558,
+    "sha256": "d2a70da33b852411ef9885ba9b115cbe6d0545ffd603cf03d3d4b2786928524c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-04.tif",
+    "size_bytes": 555,
+    "sha256": "ac7effdca104a2b2809c4aee48307147bd2280e05e55d087536476562891fe71"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-05.tif",
+    "size_bytes": 554,
+    "sha256": "85c03c2ecb395893f6cbd3632d3de332fc43f276711188b3d8fb19113e275960"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-06.tif",
+    "size_bytes": 554,
+    "sha256": "8a518876fc398d0d93579e22280e6f69c38f098dcc0ddac4cd9f9d8a2c05f46a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-07.tif",
+    "size_bytes": 555,
+    "sha256": "0f9409d1154aa198833a78ea53f0e19f25d515cf3f6d94f2a898fcec765b6a66"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-08.tif",
+    "size_bytes": 554,
+    "sha256": "60f7d927686e0037acd1d08dd8f0cf675029564edd61ab38ee51be1188d1211e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-09.tif",
+    "size_bytes": 555,
+    "sha256": "41fbd2052e453d6a6f1f031d8d82f31ad2a4620eaa7bd596d11694bfdba15364"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-10.tif",
+    "size_bytes": 555,
+    "sha256": "d3938a0e4de3be06eac01e43378603811fa553089087840238cc08b33c28cd92"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-11.tif",
+    "size_bytes": 558,
+    "sha256": "a4a9f8e1432effdf09f19246e4c6a97b982cc71255166db88002324f603c6f4f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2021-12.tif",
+    "size_bytes": 449,
+    "sha256": "43e263fd02140089100a7e1c2b51996f5c73d75a72a8bf96f1665e1c5e6d85ca"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-01.tif",
+    "size_bytes": 439,
+    "sha256": "a5f51b5300581536f6c1e9191313db9be229b3ed30bc017fb5fc09bfd90de49e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-02.tif",
+    "size_bytes": 491,
+    "sha256": "ba5b1db5ae734209097846d1c98e4ee21a96eb421c4933d54dd9f75d5a3a1188"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-03.tif",
+    "size_bytes": 555,
+    "sha256": "d136d8b9216a5aa17c3477eaf78848ddfa39e99ad702d44f15db157b7d8741f6"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-04.tif",
+    "size_bytes": 556,
+    "sha256": "6da4b17d887f2e943d0306f6a8ac91b29a99958c4618ba341fcaaaaada8dfc2f"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-05.tif",
+    "size_bytes": 550,
+    "sha256": "953bea0a466f0d0da20dda78e5439d631dab43ac2a9b383b822c83fb8aa2c5f5"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-06.tif",
+    "size_bytes": 554,
+    "sha256": "15b27687eb2c0e84e603abc489ea9c70613415591d22af5c3137b537c5060114"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-07.tif",
+    "size_bytes": 554,
+    "sha256": "b3bc887cd016c53281ac7a0c916cec4b8bb198e774214249088d2d8dfdf4eecc"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-08.tif",
+    "size_bytes": 555,
+    "sha256": "be67f1c7dfb7c66e69c0d37c46ffa6fa816e6384b9162fd1572ac7e1ece72006"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-09.tif",
+    "size_bytes": 559,
+    "sha256": "fe2c301008473fac40a459d2343c8ac566a37eb4ed785f1cac239770e330607c"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-10.tif",
+    "size_bytes": 559,
+    "sha256": "0958d319fa6b655e126bdbb3cf8d5a0f994f8e3561e5314097d28326bd686a05"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-11.tif",
+    "size_bytes": 558,
+    "sha256": "b0774bfd3ab851df298621f72231e5370465886f799b319278791a4ae6c02671"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2022-12.tif",
+    "size_bytes": 556,
+    "sha256": "8a9fe8620ad0618f81b997719348e147ca41350e91c001ec19f0642f8727877b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-01.tif",
+    "size_bytes": 526,
+    "sha256": "8d78a333e3e48a660413e2c72a8322004991de22cd09b6559f5785ac27503824"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-02.tif",
+    "size_bytes": 558,
+    "sha256": "d3606ad7615a4685824a88c4abc04d5b1eb04053af6f20445060a84dd02d69c1"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-03.tif",
+    "size_bytes": 558,
+    "sha256": "ab28f26ccaa6a238de810f50e4ae23d2ea3fc9475b27315e025b6cb4214f833a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-04.tif",
+    "size_bytes": 556,
+    "sha256": "4d415e9427a0df08d872a6616c77fb7bf8df05e6b5c38adfde896845f1cc54a8"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-05.tif",
+    "size_bytes": 554,
+    "sha256": "38330d3d7ca1095a7081fa47379ce47284132e9d54a7a41bff17538ade37fdb3"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-06.tif",
+    "size_bytes": 555,
+    "sha256": "b80e0d0da4ed0db092c4e85fbd3c26736616c49bbcaf23eaf833aa8785686939"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-07.tif",
+    "size_bytes": 553,
+    "sha256": "30f83b777a62bbfe97796a1263d9ee8a3241b041a62eb2f0aa86fdb2b124ec7d"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-08.tif",
+    "size_bytes": 555,
+    "sha256": "a2f13b2974c17a7333e1cfd33cbeb9ed422280229f3e2eb0891dbea302ac5494"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-09.tif",
+    "size_bytes": 558,
+    "sha256": "959686577a2c00b1d842e45634ca4df97a107a6e13e6aa95e5a497d682b80266"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-10.tif",
+    "size_bytes": 558,
+    "sha256": "c0cbe0a2e2a738c52a37ec9528acf67c4490acf7365b14684a0e0bc04b1b267b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-11.tif",
+    "size_bytes": 554,
+    "sha256": "75aa7b607bcb9992b40cccc6dd1868e6e0b15e3194e0fd8bcc20b2ac5598dbd1"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2023-12.tif",
+    "size_bytes": 556,
+    "sha256": "f4b3d83702f227da56f36baca9b7dcbaa8cb9d73ca83af84af3c98f21d28a01a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-01.tif",
+    "size_bytes": 556,
+    "sha256": "0f8cc1e4ee708381b06a6f9d2c70169100a1ac454da361187fb7e28bf2a73b28"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-02.tif",
+    "size_bytes": 558,
+    "sha256": "81ca660a39e1349df3ce80656bd330e2a435f2f8135a8af6f32a6ab40a7b5db2"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-03.tif",
+    "size_bytes": 558,
+    "sha256": "4982befe3c3bfab9aeccddf9c7bdee5432b39081e28ec75b6c9f91b12d9a940b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-04.tif",
+    "size_bytes": 556,
+    "sha256": "6b8b75a85fe77f0d35d801dcabbd8b90d91029de74863f55bef76d4a83f4f4dc"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-05.tif",
+    "size_bytes": 557,
+    "sha256": "5958425910459a0c21bc3e586f0c152266f3f8f449430a3c4b027a0022ecbdd7"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-06.tif",
+    "size_bytes": 554,
+    "sha256": "deaf97ac87fe2f2b08dd38eed6ed323a679a29761449f90c99de116e74477519"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-07.tif",
+    "size_bytes": 559,
+    "sha256": "089e885eb4b951c94bbfad93a5d92e4d11b0ca3def6d2303237a79dc01296323"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-08.tif",
+    "size_bytes": 554,
+    "sha256": "6f01bbcafe6cfda2b016c9227c0759863b7899c3e6606e7166fa8944028af7d7"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-09.tif",
+    "size_bytes": 558,
+    "sha256": "13c7d6298db3b2fca4b12da3cd94d426dc51979ea8e1b690e99abb3cf6ecf5db"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-10.tif",
+    "size_bytes": 558,
+    "sha256": "ea2874c5161870899212583bae9024d428f3ff8b348b7ee0a0a6f9d547271350"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-11.tif",
+    "size_bytes": 555,
+    "sha256": "30fa1ebe061280e7201f39e66a5a163c10be78072ca5886dde4bddfdde91e841"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2024-12.tif",
+    "size_bytes": 557,
+    "sha256": "cc486cb98ff5665259fa4e8d239ff1ae14a56a80f93b3a83fa65b734380fc531"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-01.tif",
+    "size_bytes": 558,
+    "sha256": "15e2432e1268df9af96ca16a0153532ae5869551764e62c8202afc0307b0abba"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-02.tif",
+    "size_bytes": 554,
+    "sha256": "340d90e9b0cad18ab5f19d4f2b0b08d83efc05a5b084696b3ea29168ab568744"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-03.tif",
+    "size_bytes": 556,
+    "sha256": "be1626366adfd6d7dff5eaf007ea01486bf45f13ad2c4be65ee181239ed0930d"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-04.tif",
+    "size_bytes": 558,
+    "sha256": "cd39389e8cdedda8c3f8a3ae20a955b688b104c118a6a64bae9890d1ebba5515"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-05.tif",
+    "size_bytes": 555,
+    "sha256": "97f43ed32d2a06e75996eeb794cd0e1385f041d01f4371aff5a1452a58f0752e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-06.tif",
+    "size_bytes": 558,
+    "sha256": "e7aea3f827a260fafb5142816367ac9520aa60ae3b878702e0b1b5367ad4cf99"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-07.tif",
+    "size_bytes": 554,
+    "sha256": "bcd0607c633f5dc36edd932f3ffd83be3e7054c935d3fd95549d9cd00dd6b479"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-08.tif",
+    "size_bytes": 554,
+    "sha256": "f05a1cf41999f35e1136467850168c5cdfb15423abbfc80915bcd4d03852ed4b"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-09.tif",
+    "size_bytes": 557,
+    "sha256": "a69348f9c3348e7e84c5e3fab8f8b016bcf6be99a392b6ebfa754ca20d128647"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-10.tif",
+    "size_bytes": 553,
+    "sha256": "983dce51bdbcabdb9a2ad8adec8b089fdbc12cb1baedc8083f9b06aed7f344c0"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-11.tif",
+    "size_bytes": 436,
+    "sha256": "9f28b1c4cfb60d7376ed9fb9167bbb0ef89a012a2f7b2a630d0d1972cc2a44f4"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/monthly_tif/chirps_2025-12.tif",
+    "size_bytes": 556,
+    "sha256": "5710b41c5736b1f82adefeca46677e61692c85b2c51db3485303259ad7e12da9"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2016.nc",
+    "size_bytes": 28022,
+    "sha256": "ce91be01b1b6e00ef8b2ad39f8b9582a18ed359a81c20a8bee7513c99585126a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2017.nc",
+    "size_bytes": 28022,
+    "sha256": "72b6bc12eed10454c386850d70aac0e13b533887d83ad96d3dd5630c2aaf5975"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2018.nc",
+    "size_bytes": 28022,
+    "sha256": "b26dc3e567273c9752008fabede572a6ad7f0b5437546559834460119c369bc3"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2019.nc",
+    "size_bytes": 28022,
+    "sha256": "ef164e425af518656301bf1b7b0c8f9147de7b5d7102cc78ee32acc1207dc137"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2020.nc",
+    "size_bytes": 28022,
+    "sha256": "8bfa6db0d695c940eb2b962829e5bb2590bbceba400cfd4bd8de6ea41e217fa8"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2021.nc",
+    "size_bytes": 28022,
+    "sha256": "4aefe4b7eae74992976d41634ea423e7bdd3b8267dcc69d993900f00f76f0219"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2022.nc",
+    "size_bytes": 28022,
+    "sha256": "cb4a58da8ca838a415c954d9c967bee3276ee596f0187617eb7cc96f3b6ebc89"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2023.nc",
+    "size_bytes": 28022,
+    "sha256": "403f72eaa89e24adc59f5ec68d990d5d466d0ddbe4608bd5ec072a354e5a798e"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2024.nc",
+    "size_bytes": 28022,
+    "sha256": "185a569bbf5bef28eb72121324e73176b950ab6964043451a9fb0b52b83fac9a"
+  },
+  {
+    "group": "chirps_v3",
+    "path": "processed_data/chirps_v3/netcdf/xinzheng_chirps_v3_2025.nc",
+    "size_bytes": 28022,
+    "sha256": "f817944853b2a93cc8f716652b2dca311f80f67c9307f4c1005b8e2ac26cd1d8"
+  },
+  {
+    "group": "osm",
+    "path": "processed_data/osm/osm_roads.gpkg",
+    "size_bytes": 1888256,
+    "sha256": "8a7769ac071c4e7bb61090913575c942e0df278dc51d249f833188df6e777f0b"
+  },
+  {
+    "group": "osm",
+    "path": "processed_data/osm/osm_waterways.gpkg",
+    "size_bytes": 118784,
+    "sha256": "e33e6a4ffa01dd58716c09422f8735a80fafcf70d1675074d3f83f793c4c571c"
+  },
+  {
+    "group": "osm",
+    "path": "processed_data/osm/osm_waterbodies.gpkg",
+    "size_bytes": 335872,
+    "sha256": "b20a15fd4259af6cd663f2442ce952a3596a92e675d00afcd36ca0759f39fcb6"
+  },
+  {
+    "group": "boundary",
+    "path": "processed_data/boundary/xinzheng_boundary.geojson",
+    "size_bytes": 2596,
+    "sha256": "fcc880b7b1eb8185d07825aad0e283a2414ee4a506a96f9dc39fedd55014f792"
+  },
+  {
+    "group": "boundary",
+    "path": "processed_data/boundary/xinzheng_aoi_4547.gpkg",
+    "size_bytes": 98304,
+    "sha256": "72f2d0585f658be523f5eff1befc1aced2e80079e3e473c00868640a31b36d7e"
+  },
+  {
+    "group": "boundary",
+    "path": "processed_data/boundary/xinzheng_aoi_4326.geojson",
+    "size_bytes": 3084,
+    "sha256": "b4f6025f14d7a55eaf5647e5eb885490c37e5ce11958c355f0be5ab76bc68e7a"
+  }
+]
